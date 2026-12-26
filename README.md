@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Kunal Jadhav — Developer Portfolio
 
 A responsive React + Vite portfolio built from the information in Kunal's uploaded resume.
@@ -34,3 +35,6 @@ The contact actions use `mailto:` and the email-copy button. There is no backend
 ## Deploy
 
 Import this project into Vercel, or run `npm run build` and deploy the generated `dist` directory to a static hosting provider.
+=======
+# New_Kunal_Portfolio
+>>>>>>> 3697712dc02f29b7e55d6560d05912e6167ff9ad
