@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="gradient">
+      <stop offset="0%" stop-color="#9b70ff"></stop>
+      <stop offset="100%" stop-color="#53c9e8"></stop>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#0c0b16" stroke="url(#gradient)" stroke-width="2"></rect>
+
+  <text x="32" y="43" font-size="35" text-anchor="middle" font-weight="bold" font-family="Arial" fill="url(#gradient)">K.</text>
+</svg>
